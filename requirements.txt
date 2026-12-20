@@ -3,3 +3,4 @@ awkward
 numpy
 matplotlib
 vector
+fsspec_xrootd
