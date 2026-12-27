@@ -6,3 +6,4 @@ vector
 fsspec-xrootd
 ROOT
 
+coffea
